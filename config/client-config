@@ -1,0 +1,13 @@
+{
+    "operation": 3,
+    "num_ands": 8,
+    "malicious": true,
+    "data_size (2^x)": 18,
+    "float": false,
+    "libfss_optimized": true,
+    "gamma": 301605421,
+    "delta": 1942996683,
+    "zeta": 978324241,
+    "beta": "41329282593486595322108969034959287877475574693691251894645269636193266847551",
+    "source_path": "./data/Taxi_Trips__2013-2023.csv"
+}

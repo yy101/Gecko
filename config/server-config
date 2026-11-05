@@ -1,0 +1,10 @@
+{
+    "thread_num": 16,
+    "malicious": true,
+    "ring_size": 128,
+    "data_size (2^x)": 18,
+    "Cass_IP": "<machine-ip>",
+    "dc": "dc1",
+    "libfss_optimized": true,
+    "cassandra": true
+}

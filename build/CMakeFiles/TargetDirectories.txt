@@ -1,0 +1,7 @@
+/root/Gecko-master/build/CMakeFiles/server.dir
+/root/Gecko-master/build/CMakeFiles/client.dir
+/root/Gecko-master/build/CMakeFiles/clean-all.dir
+/root/Gecko-master/build/CMakeFiles/package.dir
+/root/Gecko-master/build/CMakeFiles/package_source.dir
+/root/Gecko-master/build/CMakeFiles/edit_cache.dir
+/root/Gecko-master/build/CMakeFiles/rebuild_cache.dir

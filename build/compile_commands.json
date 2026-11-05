@@ -1,0 +1,122 @@
+[
+{
+  "directory": "/root/Gecko-master/build",
+  "command": "/usr/bin/g++  -I/root/Gecko-master/include -pthread -O3 -fomit-frame-pointer -march=native -Wall -ffast-math -fopenmp -g3 -Wall -o CMakeFiles/server.dir/src/Cass/Cass.cpp.o -c /root/Gecko-master/src/Cass/Cass.cpp",
+  "file": "/root/Gecko-master/src/Cass/Cass.cpp"
+},
+{
+  "directory": "/root/Gecko-master/build",
+  "command": "/usr/bin/g++  -I/root/Gecko-master/include -pthread -O3 -fomit-frame-pointer -march=native -Wall -ffast-math -fopenmp -g3 -Wall -o CMakeFiles/server.dir/src/FSS/fss-client.cpp.o -c /root/Gecko-master/src/FSS/fss-client.cpp",
+  "file": "/root/Gecko-master/src/FSS/fss-client.cpp"
+},
+{
+  "directory": "/root/Gecko-master/build",
+  "command": "/usr/bin/g++  -I/root/Gecko-master/include -pthread -O3 -fomit-frame-pointer -march=native -Wall -ffast-math -fopenmp -g3 -Wall -o CMakeFiles/server.dir/src/FSS/fss-common.cpp.o -c /root/Gecko-master/src/FSS/fss-common.cpp",
+  "file": "/root/Gecko-master/src/FSS/fss-common.cpp"
+},
+{
+  "directory": "/root/Gecko-master/build",
+  "command": "/usr/bin/g++  -I/root/Gecko-master/include -pthread -O3 -fomit-frame-pointer -march=native -Wall -ffast-math -fopenmp -g3 -Wall -o CMakeFiles/server.dir/src/FSS/fss-server.cpp.o -c /root/Gecko-master/src/FSS/fss-server.cpp",
+  "file": "/root/Gecko-master/src/FSS/fss-server.cpp"
+},
+{
+  "directory": "/root/Gecko-master/build",
+  "command": "/usr/bin/g++  -I/root/Gecko-master/include -pthread -O3 -fomit-frame-pointer -march=native -Wall -ffast-math -fopenmp -g3 -Wall -o CMakeFiles/server.dir/src/ServerMain.cpp.o -c /root/Gecko-master/src/ServerMain.cpp",
+  "file": "/root/Gecko-master/src/ServerMain.cpp"
+},
+{
+  "directory": "/root/Gecko-master/build",
+  "command": "/usr/bin/g++  -I/root/Gecko-master/include -pthread -O3 -fomit-frame-pointer -march=native -Wall -ffast-math -fopenmp -g3 -Wall -o CMakeFiles/server.dir/src/connection/NodeConfiguration.cpp.o -c /root/Gecko-master/src/connection/NodeConfiguration.cpp",
+  "file": "/root/Gecko-master/src/connection/NodeConfiguration.cpp"
+},
+{
+  "directory": "/root/Gecko-master/build",
+  "command": "/usr/bin/g++  -I/root/Gecko-master/include -pthread -O3 -fomit-frame-pointer -march=native -Wall -ffast-math -fopenmp -g3 -Wall -o CMakeFiles/server.dir/src/connection/NodeNetwork.cpp.o -c /root/Gecko-master/src/connection/NodeNetwork.cpp",
+  "file": "/root/Gecko-master/src/connection/NodeNetwork.cpp"
+},
+{
+  "directory": "/root/Gecko-master/build",
+  "command": "/usr/bin/g++  -I/root/Gecko-master/include -pthread -O3 -fomit-frame-pointer -march=native -Wall -ffast-math -fopenmp -g3 -Wall -o CMakeFiles/server.dir/src/protocols_basic/Mult.cpp.o -c /root/Gecko-master/src/protocols_basic/Mult.cpp",
+  "file": "/root/Gecko-master/src/protocols_basic/Mult.cpp"
+},
+{
+  "directory": "/root/Gecko-master/build",
+  "command": "/usr/bin/g++  -I/root/Gecko-master/include -pthread -O3 -fomit-frame-pointer -march=native -Wall -ffast-math -fopenmp -g3 -Wall -o CMakeFiles/server.dir/src/protocols_basic/Open.cpp.o -c /root/Gecko-master/src/protocols_basic/Open.cpp",
+  "file": "/root/Gecko-master/src/protocols_basic/Open.cpp"
+},
+{
+  "directory": "/root/Gecko-master/build",
+  "command": "/usr/bin/g++  -I/root/Gecko-master/include -pthread -O3 -fomit-frame-pointer -march=native -Wall -ffast-math -fopenmp -g3 -Wall -o CMakeFiles/server.dir/src/server_extension/server_extension.cpp.o -c /root/Gecko-master/src/server_extension/server_extension.cpp",
+  "file": "/root/Gecko-master/src/server_extension/server_extension.cpp"
+},
+{
+  "directory": "/root/Gecko-master/build",
+  "command": "/usr/bin/g++  -I/root/Gecko-master/include -pthread -O3 -fomit-frame-pointer -march=native -Wall -ffast-math -fopenmp -g3 -Wall -o CMakeFiles/server.dir/src/utilities/ThreadPool.cpp.o -c /root/Gecko-master/src/utilities/ThreadPool.cpp",
+  "file": "/root/Gecko-master/src/utilities/ThreadPool.cpp"
+},
+{
+  "directory": "/root/Gecko-master/build",
+  "command": "/usr/bin/g++  -I/root/Gecko-master/include -pthread -O3 -fomit-frame-pointer -march=native -Wall -ffast-math -fopenmp -g3 -Wall -o CMakeFiles/server.dir/src/utilities/aes_ni.cpp.o -c /root/Gecko-master/src/utilities/aes_ni.cpp",
+  "file": "/root/Gecko-master/src/utilities/aes_ni.cpp"
+},
+{
+  "directory": "/root/Gecko-master/build",
+  "command": "/usr/bin/g++  -I/root/Gecko-master/include -pthread -O3 -fomit-frame-pointer -march=native -Wall -ffast-math -fopenmp -g3 -Wall -o CMakeFiles/server.dir/src/utilities/config_params.cpp.o -c /root/Gecko-master/src/utilities/config_params.cpp",
+  "file": "/root/Gecko-master/src/utilities/config_params.cpp"
+},
+{
+  "directory": "/root/Gecko-master/build",
+  "command": "/usr/bin/g++  -I/root/Gecko-master/include -pthread -O3 -fomit-frame-pointer -march=native -Wall -ffast-math -fopenmp -g3 -Wall -o CMakeFiles/server.dir/src/utilities/mpc_util.cpp.o -c /root/Gecko-master/src/utilities/mpc_util.cpp",
+  "file": "/root/Gecko-master/src/utilities/mpc_util.cpp"
+},
+{
+  "directory": "/root/Gecko-master/build",
+  "command": "/usr/bin/g++  -I/root/Gecko-master/include -pthread -O3 -fomit-frame-pointer -march=native -Wall -ffast-math -fopenmp -g3 -Wall -o CMakeFiles/client.dir/src/ClientMain.cpp.o -c /root/Gecko-master/src/ClientMain.cpp",
+  "file": "/root/Gecko-master/src/ClientMain.cpp"
+},
+{
+  "directory": "/root/Gecko-master/build",
+  "command": "/usr/bin/g++  -I/root/Gecko-master/include -pthread -O3 -fomit-frame-pointer -march=native -Wall -ffast-math -fopenmp -g3 -Wall -o CMakeFiles/client.dir/src/FSS/fss-client.cpp.o -c /root/Gecko-master/src/FSS/fss-client.cpp",
+  "file": "/root/Gecko-master/src/FSS/fss-client.cpp"
+},
+{
+  "directory": "/root/Gecko-master/build",
+  "command": "/usr/bin/g++  -I/root/Gecko-master/include -pthread -O3 -fomit-frame-pointer -march=native -Wall -ffast-math -fopenmp -g3 -Wall -o CMakeFiles/client.dir/src/FSS/fss-common.cpp.o -c /root/Gecko-master/src/FSS/fss-common.cpp",
+  "file": "/root/Gecko-master/src/FSS/fss-common.cpp"
+},
+{
+  "directory": "/root/Gecko-master/build",
+  "command": "/usr/bin/g++  -I/root/Gecko-master/include -pthread -O3 -fomit-frame-pointer -march=native -Wall -ffast-math -fopenmp -g3 -Wall -o CMakeFiles/client.dir/src/FSS/fss-server.cpp.o -c /root/Gecko-master/src/FSS/fss-server.cpp",
+  "file": "/root/Gecko-master/src/FSS/fss-server.cpp"
+},
+{
+  "directory": "/root/Gecko-master/build",
+  "command": "/usr/bin/g++  -I/root/Gecko-master/include -pthread -O3 -fomit-frame-pointer -march=native -Wall -ffast-math -fopenmp -g3 -Wall -o CMakeFiles/client.dir/src/PRP/shuffle.cpp.o -c /root/Gecko-master/src/PRP/shuffle.cpp",
+  "file": "/root/Gecko-master/src/PRP/shuffle.cpp"
+},
+{
+  "directory": "/root/Gecko-master/build",
+  "command": "/usr/bin/g++  -I/root/Gecko-master/include -pthread -O3 -fomit-frame-pointer -march=native -Wall -ffast-math -fopenmp -g3 -Wall -o CMakeFiles/client.dir/src/client_extension/client_extension.cpp.o -c /root/Gecko-master/src/client_extension/client_extension.cpp",
+  "file": "/root/Gecko-master/src/client_extension/client_extension.cpp"
+},
+{
+  "directory": "/root/Gecko-master/build",
+  "command": "/usr/bin/g++  -I/root/Gecko-master/include -pthread -O3 -fomit-frame-pointer -march=native -Wall -ffast-math -fopenmp -g3 -Wall -o CMakeFiles/client.dir/src/utilities/ThreadPool.cpp.o -c /root/Gecko-master/src/utilities/ThreadPool.cpp",
+  "file": "/root/Gecko-master/src/utilities/ThreadPool.cpp"
+},
+{
+  "directory": "/root/Gecko-master/build",
+  "command": "/usr/bin/g++  -I/root/Gecko-master/include -pthread -O3 -fomit-frame-pointer -march=native -Wall -ffast-math -fopenmp -g3 -Wall -o CMakeFiles/client.dir/src/utilities/aes_ni.cpp.o -c /root/Gecko-master/src/utilities/aes_ni.cpp",
+  "file": "/root/Gecko-master/src/utilities/aes_ni.cpp"
+},
+{
+  "directory": "/root/Gecko-master/build",
+  "command": "/usr/bin/g++  -I/root/Gecko-master/include -pthread -O3 -fomit-frame-pointer -march=native -Wall -ffast-math -fopenmp -g3 -Wall -o CMakeFiles/client.dir/src/utilities/config_params.cpp.o -c /root/Gecko-master/src/utilities/config_params.cpp",
+  "file": "/root/Gecko-master/src/utilities/config_params.cpp"
+},
+{
+  "directory": "/root/Gecko-master/build",
+  "command": "/usr/bin/g++  -I/root/Gecko-master/include -pthread -O3 -fomit-frame-pointer -march=native -Wall -ffast-math -fopenmp -g3 -Wall -o CMakeFiles/client.dir/src/utilities/mpc_util.cpp.o -c /root/Gecko-master/src/utilities/mpc_util.cpp",
+  "file": "/root/Gecko-master/src/utilities/mpc_util.cpp"
+}
+]
